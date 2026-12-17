@@ -2,8 +2,13 @@ ICT-NOTES
 
 
 Cloud Computing:
-Cloud Computing is the on-demand delivery of IT resources like servers, databases, networking, software, and AI tools over the internet. The user can access the resources anywhere from any device using the internet.
+Cloud Computing is the on-demand delivery of IT resources like servers, databases, networking, software, and AI tools over the internet. The user can access the resources anywhere from any device using the internet. 
+For Example, I save my photos on Google Drive and open them later on my phone.
+
 Internet: 
-It is a huge network that connects computers all over the world. It lets devices share information with each other. We use it to search, send messages and watch videos.
+It is a huge network that connects computers all over the world. It lets devices share information with each other. We use it to search, send messages and watch videos. 
+For example, I use the internet to send messages to my friends on WhatsApp.
+
 Software: 
-It is a set of programs that tells a computer what to do. We cannot touch it, unlike hardware. It helps us perform tasks such as writing or browsing. MS Word is one example.
+It is a set of programs that tells a computer what to do. We cannot touch it, unlike hardware. It helps us perform tasks such as writing or browsing. 
+For example, I use MS Word to write my assignments.
